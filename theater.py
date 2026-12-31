@@ -3,7 +3,8 @@
 # Work in order: Level 1 first, then 2, 3, 4, 5. Run "python check.py" any time.
 #
 # My plan:
-# Create a for-loop with a if-loop embedded so that the function can loop through the chart and add the coordinate of each "O". I need to figure out how to return the each value back to the empty list as the function runs and a built-in method that gives the x and y value of the opened seat. 
+# Create a for-loop with a if-loop embedded so that the function can loop through the chart and add the coordinate of each "O".
+# I need to figure out how to return the each value back to the empty list as the function runs and a built-in method that gives the x and y value of the opened seat. 
 
 from data import CHART, EVENTS, SHOWS
 
