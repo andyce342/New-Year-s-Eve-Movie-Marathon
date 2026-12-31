@@ -27,4 +27,5 @@ What I fixed or rejected:
 
 How I verified it: 
 I ran theater.py, and the output started with (1, 3), (1, 4), (1, 6) as expected. Counting the printed seats gives a total of 28, which matches the Check yourself entirely. I then ran python check.py, which reported "Level 1: works".
+
 -----------------------------------------------------------------------------------------------------------------------
